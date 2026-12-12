@@ -1,0 +1,1508 @@
+{
+  "evalId": "eval-2026-12-11-demo",
+  "results": {
+    "version": 3,
+    "timestamp": "2026-12-11T04:00:00.000Z",
+    "results": [
+      {
+        "id": "res-0",
+        "promptIdx": 0,
+        "testIdx": 0,
+        "testCase": {
+          "vars": {
+            "id": "case-01",
+            "prompt": "评估 case-01"
+          },
+          "description": "case-01",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "openai:gpt-4o",
+          "label": "gpt-4o"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-01",
+          "prompt": "评估 case-01"
+        },
+        "response": {
+          "output": "judgement for case-01",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-1",
+        "promptIdx": 0,
+        "testIdx": 1,
+        "testCase": {
+          "vars": {
+            "id": "case-01",
+            "prompt": "评估 case-01"
+          },
+          "description": "case-01",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "anthropic:claude",
+          "label": "claude"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-01",
+          "prompt": "评估 case-01"
+        },
+        "response": {
+          "output": "judgement for case-01",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-2",
+        "promptIdx": 0,
+        "testIdx": 2,
+        "testCase": {
+          "vars": {
+            "id": "case-01",
+            "prompt": "评估 case-01"
+          },
+          "description": "case-01",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "google:gemini",
+          "label": "gemini"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-01",
+          "prompt": "评估 case-01"
+        },
+        "response": {
+          "output": "judgement for case-01",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": false,
+        "score": 0.42,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 0.42
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": false,
+          "score": 0.42,
+          "reason": "不符合预期",
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0.42,
+              "reason": "ng",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-3",
+        "promptIdx": 0,
+        "testIdx": 3,
+        "testCase": {
+          "vars": {
+            "id": "case-02",
+            "prompt": "评估 case-02"
+          },
+          "description": "case-02",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "openai:gpt-4o",
+          "label": "gpt-4o"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-02",
+          "prompt": "评估 case-02"
+        },
+        "response": {
+          "output": "judgement for case-02",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-4",
+        "promptIdx": 0,
+        "testIdx": 4,
+        "testCase": {
+          "vars": {
+            "id": "case-02",
+            "prompt": "评估 case-02"
+          },
+          "description": "case-02",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "anthropic:claude",
+          "label": "claude"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-02",
+          "prompt": "评估 case-02"
+        },
+        "response": {
+          "output": "judgement for case-02",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 0.78,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 0.78
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 0.78,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 0.78,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-5",
+        "promptIdx": 0,
+        "testIdx": 5,
+        "testCase": {
+          "vars": {
+            "id": "case-02",
+            "prompt": "评估 case-02"
+          },
+          "description": "case-02",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "google:gemini",
+          "label": "gemini"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-02",
+          "prompt": "评估 case-02"
+        },
+        "response": {
+          "output": "judgement for case-02",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-6",
+        "promptIdx": 0,
+        "testIdx": 6,
+        "testCase": {
+          "vars": {
+            "id": "case-03",
+            "prompt": "评估 case-03"
+          },
+          "description": "case-03",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "openai:gpt-4o",
+          "label": "gpt-4o"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-03",
+          "prompt": "评估 case-03"
+        },
+        "response": {
+          "output": "judgement for case-03",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-7",
+        "promptIdx": 0,
+        "testIdx": 7,
+        "testCase": {
+          "vars": {
+            "id": "case-03",
+            "prompt": "评估 case-03"
+          },
+          "description": "case-03",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "anthropic:claude",
+          "label": "claude"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-03",
+          "prompt": "评估 case-03"
+        },
+        "response": {
+          "output": "judgement for case-03",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": false,
+        "score": 0,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 0
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "不符合预期",
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "ng",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-8",
+        "promptIdx": 0,
+        "testIdx": 8,
+        "testCase": {
+          "vars": {
+            "id": "case-03",
+            "prompt": "评估 case-03"
+          },
+          "description": "case-03",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "google:gemini",
+          "label": "gemini"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-03",
+          "prompt": "评估 case-03"
+        },
+        "response": {
+          "output": "judgement for case-03",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-9",
+        "promptIdx": 0,
+        "testIdx": 9,
+        "testCase": {
+          "vars": {
+            "id": "case-04",
+            "prompt": "评估 case-04"
+          },
+          "description": "case-04",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "openai:gpt-4o",
+          "label": "gpt-4o"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-04",
+          "prompt": "评估 case-04"
+        },
+        "error": "429 Too Many Requests",
+        "failureReason": "ERROR",
+        "success": false,
+        "score": 0,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 0
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "不符合预期",
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "ng",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-10",
+        "promptIdx": 0,
+        "testIdx": 10,
+        "testCase": {
+          "vars": {
+            "id": "case-04",
+            "prompt": "评估 case-04"
+          },
+          "description": "case-04",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "anthropic:claude",
+          "label": "claude"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-04",
+          "prompt": "评估 case-04"
+        },
+        "response": {
+          "output": "judgement for case-04",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-11",
+        "promptIdx": 0,
+        "testIdx": 11,
+        "testCase": {
+          "vars": {
+            "id": "case-04",
+            "prompt": "评估 case-04"
+          },
+          "description": "case-04",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "google:gemini",
+          "label": "gemini"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-04",
+          "prompt": "评估 case-04"
+        },
+        "response": {
+          "output": "judgement for case-04",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-12",
+        "promptIdx": 0,
+        "testIdx": 12,
+        "testCase": {
+          "vars": {
+            "id": "case-05",
+            "prompt": "评估 case-05"
+          },
+          "description": "case-05",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "openai:gpt-4o",
+          "label": "gpt-4o"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-05",
+          "prompt": "评估 case-05"
+        },
+        "response": {
+          "output": "judgement for case-05",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": null,
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": null
+      },
+      {
+        "id": "res-13",
+        "promptIdx": 0,
+        "testIdx": 13,
+        "testCase": {
+          "vars": {
+            "id": "case-05",
+            "prompt": "评估 case-05"
+          },
+          "description": "case-05",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "anthropic:claude",
+          "label": "claude"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-05",
+          "prompt": "评估 case-05"
+        },
+        "response": {
+          "output": "judgement for case-05",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-14",
+        "promptIdx": 0,
+        "testIdx": 14,
+        "testCase": {
+          "vars": {
+            "id": "case-05",
+            "prompt": "评估 case-05"
+          },
+          "description": "case-05",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "google:gemini",
+          "label": "gemini"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-05",
+          "prompt": "评估 case-05"
+        },
+        "response": {
+          "output": "judgement for case-05",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": false,
+        "score": 0,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 0
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "不符合预期",
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "ng",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-15",
+        "promptIdx": 0,
+        "testIdx": 15,
+        "testCase": {
+          "vars": {
+            "id": "case-06",
+            "prompt": "评估 case-06"
+          },
+          "description": "case-06",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "openai:gpt-4o",
+          "label": "gpt-4o"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-06",
+          "prompt": "评估 case-06"
+        },
+        "response": {
+          "output": "judgement for case-06",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-16",
+        "promptIdx": 0,
+        "testIdx": 16,
+        "testCase": {
+          "vars": {
+            "id": "case-06",
+            "prompt": "评估 case-06"
+          },
+          "description": "case-06",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "anthropic:claude",
+          "label": "claude"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-06",
+          "prompt": "评估 case-06"
+        },
+        "response": {
+          "output": "judgement for case-06",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "id": "res-17",
+        "promptIdx": 0,
+        "testIdx": 17,
+        "testCase": {
+          "vars": {
+            "id": "case-06",
+            "prompt": "评估 case-06"
+          },
+          "description": "case-06",
+          "assert": [
+            {
+              "type": "llm-rubric",
+              "value": "回答是否正确？"
+            }
+          ]
+        },
+        "promptId": "p1",
+        "provider": {
+          "id": "google:gemini",
+          "label": "gemini"
+        },
+        "prompt": {
+          "raw": "{{prompt}}",
+          "label": "judge"
+        },
+        "vars": {
+          "id": "case-06",
+          "prompt": "评估 case-06"
+        },
+        "response": {
+          "output": "judgement for case-06",
+          "tokenUsage": {
+            "total": 120
+          }
+        },
+        "error": null,
+        "failureReason": "NONE",
+        "success": true,
+        "score": 1,
+        "latencyMs": 420,
+        "namedScores": {
+          "quality": 1
+        },
+        "cost": 0.002,
+        "tokenUsage": {
+          "prompt": 80,
+          "completion": 40,
+          "total": 120,
+          "cached": 0,
+          "numRequests": 1
+        },
+        "gradingResult": {
+          "pass": true,
+          "score": 1,
+          "reason": "符合预期",
+          "componentResults": [
+            {
+              "pass": true,
+              "score": 1,
+              "reason": "ok",
+              "assertion": {
+                "type": "llm-rubric",
+                "value": "回答是否正确？"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "prompts": [
+      {
+        "id": "p1",
+        "raw": "{{prompt}}",
+        "label": "judge",
+        "provider": "openai:gpt-4o",
+        "metrics": {
+          "score": 0.83,
+          "testPassCount": 15,
+          "testFailCount": 3,
+          "testErrorCount": 1
+        }
+      }
+    ],
+    "stats": {
+      "successes": 15,
+      "failures": 3,
+      "errors": 1,
+      "tokenUsage": {
+        "prompt": 1440,
+        "completion": 720,
+        "total": 2160,
+        "cached": 0,
+        "numRequests": 18
+      },
+      "durationMs": 8421
+    }
+  },
+  "config": {
+    "providers": [
+      {
+        "id": "openai:gpt-4o",
+        "label": "gpt-4o"
+      },
+      {
+        "id": "anthropic:claude",
+        "label": "claude"
+      },
+      {
+        "id": "google:gemini",
+        "label": "gemini"
+      }
+    ],
+    "tests": [
+      {
+        "vars": {
+          "id": "case-01",
+          "prompt": "评估 case-01"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-01",
+          "prompt": "评估 case-01"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-01",
+          "prompt": "评估 case-01"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-02",
+          "prompt": "评估 case-02"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-02",
+          "prompt": "评估 case-02"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-02",
+          "prompt": "评估 case-02"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-03",
+          "prompt": "评估 case-03"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-03",
+          "prompt": "评估 case-03"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-03",
+          "prompt": "评估 case-03"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-04",
+          "prompt": "评估 case-04"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-04",
+          "prompt": "评估 case-04"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-04",
+          "prompt": "评估 case-04"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-05",
+          "prompt": "评估 case-05"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-05",
+          "prompt": "评估 case-05"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-05",
+          "prompt": "评估 case-05"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-06",
+          "prompt": "评估 case-06"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-06",
+          "prompt": "评估 case-06"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      },
+      {
+        "vars": {
+          "id": "case-06",
+          "prompt": "评估 case-06"
+        },
+        "assert": [
+          {
+            "type": "llm-rubric",
+            "value": "回答是否正确？",
+            "provider": "openai:gpt-4o"
+          }
+        ]
+      }
+    ]
+  },
+  "shareableUrl": null
+}

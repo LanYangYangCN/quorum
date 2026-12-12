@@ -1,0 +1,46 @@
+{
+  "name": "quorum",
+  "version": "0.2.0",
+  "description": "多投票者共识仲裁器 —— 算出「多数票是不是被同源投票者堆出来的幻觉」",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "quorum": "src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=20.6.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs",
+    "lint": "node --check src/index.mjs && node --check src/cli.mjs && node --check src/arbitration.mjs && node --check src/report.mjs && node --check src/panel.mjs && node --check src/stats.mjs && node --check src/dawidSkene.mjs && node --check src/correlation.mjs && node --check src/adapters.mjs && node --check src/budget.mjs && node --check src/stability.mjs && node --check scripts/check-rules-sync.mjs && node --check examples/demo.mjs && node --check examples/make-fixtures.mjs && node --check examples/make-adapter-fixtures.mjs",
+    "check:rules": "node scripts/check-rules-sync.mjs",
+    "fixtures": "node examples/make-fixtures.mjs && node examples/make-adapter-fixtures.mjs",
+    "audit:fwer": "node scripts/fwer-audit.mjs 120 400",
+    "verify": "npm run lint && npm run check:rules && npm test && npm run demo"
+  },
+  "keywords": [
+    "llm",
+    "judge",
+    "consensus",
+    "majority-vote",
+    "dawid-skene",
+    "correlation",
+    "ensemble",
+    "evaluation",
+    "reliability",
+    "audit",
+    "open-source"
+  ],
+  "license": "MIT",
+  "files": [
+    "src",
+    "scripts",
+    "examples",
+    "README.md",
+    "ARCHITECTURE.md",
+    "LICENSE"
+  ],
+  "dependencies": {},
+  "devDependencies": {}
+}

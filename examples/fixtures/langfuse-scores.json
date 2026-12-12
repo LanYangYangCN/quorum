@@ -1,0 +1,186 @@
+{
+  "data": [
+    {
+      "id": "sc-01",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": 0.92,
+      "dataType": "NUMERIC",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-a1",
+        "traceId": "trace-a1"
+      },
+      "metadata": {
+        "judge_model": "gpt-4o",
+        "total_cost": 0.003
+      },
+      "comment": null
+    },
+    {
+      "id": "sc-02",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": 0.88,
+      "dataType": "NUMERIC",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-a1",
+        "traceId": "trace-a1"
+      },
+      "metadata": {
+        "judge_model": "claude-3-5",
+        "total_cost": 0.003
+      },
+      "comment": null
+    },
+    {
+      "id": "sc-03",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": 0.31,
+      "dataType": "NUMERIC",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-b2",
+        "traceId": "trace-b2"
+      },
+      "metadata": {
+        "judge_model": "gpt-4o",
+        "total_cost": 0.003
+      },
+      "comment": null
+    },
+    {
+      "id": "sc-04",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": 0.44,
+      "dataType": "NUMERIC",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-b2",
+        "traceId": "trace-b2"
+      },
+      "metadata": {
+        "judge_model": "claude-3-5",
+        "total_cost": 0.003
+      },
+      "comment": null
+    },
+    {
+      "id": "sc-05",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": 0.77,
+      "dataType": "NUMERIC",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-c3",
+        "traceId": "trace-c3"
+      },
+      "metadata": {
+        "judge_model": "gpt-4o",
+        "total_cost": 0.003
+      },
+      "comment": null
+    },
+    {
+      "id": "sc-06",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": 0.81,
+      "dataType": "NUMERIC",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-c3",
+        "traceId": "trace-c3"
+      },
+      "metadata": {
+        "judge_model": "claude-3-5",
+        "total_cost": 0.003
+      },
+      "comment": null
+    },
+    {
+      "id": "sc-07",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": true,
+      "dataType": "BOOLEAN",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-d4",
+        "traceId": "trace-d4"
+      },
+      "metadata": {
+        "judge_model": "gpt-4o",
+        "total_cost": 0.003
+      },
+      "comment": null
+    },
+    {
+      "id": "sc-08",
+      "projectId": "proj-demo",
+      "name": "correctness",
+      "value": false,
+      "dataType": "BOOLEAN",
+      "source": "EVAL",
+      "environment": "production",
+      "timestamp": "2026-12-11T04:00:00.000Z",
+      "createdAt": "2026-12-11T04:00:00.000Z",
+      "updatedAt": "2026-12-11T04:00:00.000Z",
+      "subject": {
+        "kind": "trace",
+        "id": "trace-d4",
+        "traceId": "trace-d4"
+      },
+      "metadata": {
+        "judge_model": "claude-3-5",
+        "total_cost": 0.003
+      },
+      "comment": null
+    }
+  ],
+  "meta": {
+    "page": 1,
+    "limit": 50,
+    "totalItems": 8,
+    "totalPages": 1
+  }
+}
