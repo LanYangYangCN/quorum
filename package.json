@@ -12,6 +12,7 @@
   },
   "scripts": {
     "test": "node --test",
+    "check:readme": "node scripts/check-readme-commands.mjs",
     "demo": "node examples/demo.mjs",
     "lint": "node --check src/index.mjs && node --check src/cli.mjs && node --check src/arbitration.mjs && node --check src/report.mjs && node --check src/panel.mjs && node --check src/stats.mjs && node --check src/dawidSkene.mjs && node --check src/correlation.mjs && node --check src/adapters.mjs && node --check src/budget.mjs && node --check src/stability.mjs && node --check scripts/check-rules-sync.mjs && node --check examples/demo.mjs && node --check examples/make-fixtures.mjs && node --check examples/make-adapter-fixtures.mjs",
     "check:rules": "node scripts/check-rules-sync.mjs",
